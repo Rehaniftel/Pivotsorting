@@ -1,0 +1,6 @@
+{
+  "name": "Remix: PivotFinder",
+  "description": "Intelligently identify header pivots and clean tabular data from messy Excel and CSV files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
